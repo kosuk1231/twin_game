@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-<title>콩콩! 바닥 놀이터 · 14가지 발놀이</title>
+<title>콩콩! 벽·바닥 놀이터 · 놀이 중 카메라 설정</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
@@ -40,14 +40,14 @@ h1{font:400 clamp(30px,4vw,54px)/1.2 var(--display);margin:0;letter-spacing:-.03
 @media(max-width:1000px){.games{grid-template-columns:repeat(3,minmax(0,1fr))}#home{padding:24px}.head{gap:0}.head p{font-size:14px}}@media(max-width:650px){#home{padding:20px 15px}.head{position:relative;display:block;min-height:0;padding-top:10px}.head p{font-size:12px}.head h1{font-size:29px}#welcomeArt{position:static;display:block;width:100%;max-width:360px;margin:-4px auto 0}.hero-tags{position:relative;z-index:1}.hero-tags span{font-size:10px;padding:6px 8px}.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.game{min-height:222px;padding:130px 12px 16px;border-radius:22px}.game canvas.pic{width:138px;height:121px;top:20px;right:-3px}.game b{font-size:20px}.game .desc{font-size:11px}.game .tag{top:11px;left:10px;font-size:9px}.section-title h2{font-size:21px}.section-title>span{font-size:10px}.src button{font-size:17px;padding:10px 12px}.src button small{display:block;margin:3px 0 0;font-size:10px}.setup{padding:14px}}
 </style>
 <main id="home">
-  <header class="head"><div><span class="eyebrow">우리 아이 첫 발놀이 · 3세용</span><h1>콩콩! <em>바닥 놀이터</em></h1><p>발을 톡, 한 걸음 사뿐.<br>아기 친구들과 함께하는 14가지 놀이</p><div class="hero-tags"><span>큰 그림</span><span>느린 움직임</span><span>시간 제한 없이</span></div></div><canvas id="welcomeArt" width="560" height="280" aria-label="펭귄, 아기, 노란 아기상어 친구들"></canvas></header>
-  <section class="setup" aria-label="놀이 방법"><div class="src" role="group" aria-label="실행 방법"><button type="button" data-src="floor" aria-pressed="true">발로 놀기 <small>카메라 + 바닥 투사</small></button><button type="button" data-src="touch" aria-pressed="false">미리 보기 <small>카메라 없이</small></button></div><p id="status" role="status"></p>
+  <header class="head"><div><span class="eyebrow">우리 아이 첫 몸짓 놀이 · 3세용</span><h1>콩콩! <em>벽·바닥 놀이터</em></h1><p>바닥에서는 발로 톡, 벽에서는 손으로 팡!<br>아기 친구들과 함께하는 14가지 놀이</p><div class="hero-tags"><span>큰 그림</span><span>느린 움직임</span><span>시간 제한 없이</span></div></div><canvas id="welcomeArt" width="560" height="280" aria-label="펭귄, 아기, 노란 아기상어 친구들"></canvas></header>
+  <section class="setup" aria-label="놀이 방법"><div class="src" role="group" aria-label="실행 방법"><button type="button" data-src="floor" aria-pressed="true">바닥 · 발로 놀기 <small>카메라 + 바닥 투사</small></button><button type="button" data-src="wall" aria-pressed="false">벽 · 손으로 놀기 <small>카메라 + 벽 투사</small></button><button type="button" data-src="touch" aria-pressed="false">미리 보기 <small>카메라 없이</small></button></div><p id="status" role="status"></p>
   <details><summary>보호자 설정</summary><div class="opts">
-  <label><input type="checkbox" id="optSound" checked>소리와 안내 음성</label><label><input type="checkbox" id="optFeet" checked>발 위치 표시</label><label><input type="checkbox" id="optRear">뒤쪽 카메라</label>
+  <label><input type="checkbox" id="optSound" checked>소리와 안내 음성</label><label><input type="checkbox" id="optFeet" checked>인식 위치 표시</label><label><input type="checkbox" id="optRear">뒤쪽 카메라</label>
   <label>친구 움직임 <select id="optPace"><option value=".4">아주 천천히</option><option value=".65" selected>천천히 · 3세용</option><option value="1">보통</option></select></label>
   <label>쉬는 시간 <select id="optRest"><option value="0">알림 끄기</option><option value="5" selected>5분마다</option><option value="10">10분마다</option></select></label>
-  <button type="button" id="btnCalib">바닥 영역 맞추기</button><button type="button" id="btnFull">전체 화면</button></div><p class="setup-note">준비: 화면을 바닥에 비추고, 카메라에는 아이의 몸과 발이 함께 보이게 놓아 주세요. 카메라를 옮겼다면 바닥 영역을 다시 맞춰 주세요. 카메라 영상은 이 화면 안에서만 처리해요.</p></details></section>
-  <div class="section-title"><h2>오늘은 뭐 하고 놀까?</h2><span>모두 바닥에서 즐기는 놀이예요</span></div><div class="games"><button type="button" class="game" data-game="balloon" style="--card:#ffe3ed"><span class="tag">가볍게 시작</span><canvas class="pic" data-friend="baby" width="320" height="280" aria-hidden="true"></canvas><b>풍선 팡팡</b><span class="desc">풍선 위에 발을 톡! 다섯까지 세어요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
+  <button type="button" id="btnCalib">카메라 · 인식 영역 설정</button><button type="button" id="btnFull">전체 화면</button></div><p class="setup-note">준비: 벽 또는 바닥에 화면을 비추고, 카메라에는 아이의 몸과 손 또는 발이 함께 보이게 놓아 주세요. 카메라 설정에서 움직임이 닿을 영역을 맞춰 주세요. 카메라를 옮기면 다시 맞춰 주세요. 카메라 영상은 이 화면 안에서만 처리해요.</p></details></section>
+  <div class="section-title"><h2>오늘은 뭐 하고 놀까?</h2><span>벽은 손으로, 바닥은 발로 즐겨요</span></div><div class="games"><button type="button" class="game" data-game="balloon" style="--card:#ffe3ed"><span class="tag">가볍게 시작</span><canvas class="pic" data-friend="baby" width="320" height="280" aria-hidden="true"></canvas><b>풍선 팡팡</b><span class="desc">풍선 위에 발을 톡! 다섯까지 세어요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
 <button type="button" class="game" data-game="animal" style="--card:#fff1c9"><span class="tag">가볍게 시작</span><canvas class="pic" data-friend="penguin" width="320" height="280" aria-hidden="true"></canvas><b>쿨쿨 친구 깨우기</b><span class="desc">자는 친구 옆에 발을 놓으면 방긋!</span><span class="play-dot" aria-hidden="true">↗</span></button>
 <button type="button" class="game" data-game="sea" style="--card:#def3fa"><span class="tag">움직여요</span><canvas class="pic" data-friend="babyshark" width="320" height="280" aria-hidden="true"></canvas><b>아기상어와 인사</b><span class="desc">살랑살랑 헤엄치는 친구에게 발로 인사해요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
 <button type="button" class="game" data-game="run" style="--card:#e3f2d9"><span class="tag">움직여요</span><canvas class="pic" data-friend="rabbit" width="320" height="280" aria-hidden="true"></canvas><b>아기 친구 따라가기</b><span class="desc">아장아장, 깡충깡충! 친구를 따라 걸어요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
@@ -60,7 +60,7 @@ h1{font:400 clamp(30px,4vw,54px)/1.2 var(--display);margin:0;letter-spacing:-.03
 <button type="button" class="game" data-game="colors" style="--card:#eee5fa"><span class="tag">NEW · 찾아요</span><canvas class="pic" data-friend="cat" width="320" height="280" aria-hidden="true"></canvas><b>같은 색 꽃길</b><span class="desc">분홍, 초록, 보라! 같은 꽃을 찾아요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
 <button type="button" class="game" data-game="piano" style="--card:#def3fa"><span class="tag">NEW · 느껴요</span><canvas class="pic" data-friend="penguin" width="320" height="280" aria-hidden="true"></canvas><b>도레미 발피아노</b><span class="desc">발로 밟는 동그라미마다 소리가 달라요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
 <button type="button" class="game" data-game="stars" style="--card:#fff1c9"><span class="tag">NEW · 움직여요</span><canvas class="pic" data-friend="unicorn" width="320" height="280" aria-hidden="true"></canvas><b>반짝 별길</b><span class="desc">가까운 별부터 하나씩 천천히 걸어요.</span><span class="play-dot" aria-hidden="true">↗</span></button>
-<button type="button" class="game" data-game="homes" style="--card:#ffe3ed"><span class="tag">NEW · 찾아요</span><canvas class="pic" data-friend="dog" width="320" height="280" aria-hidden="true"></canvas><b>친구 집 찾기</b><span class="desc">같은 얼굴을 찾아 친구의 집에 도착!</span><span class="play-dot" aria-hidden="true">↗</span></button></div><footer>뛰지 않아도 괜찮아요. 발을 살짝 올리고 천천히 걸어도 즐길 수 있어요.</footer>
+<button type="button" class="game" data-game="homes" style="--card:#ffe3ed"><span class="tag">NEW · 찾아요</span><canvas class="pic" data-friend="dog" width="320" height="280" aria-hidden="true"></canvas><b>친구 집 찾기</b><span class="desc">같은 얼굴을 찾아 친구의 집에 도착!</span><span class="play-dot" aria-hidden="true">↗</span></button></div><footer>바닥에서는 발을 살짝, 벽에서는 손을 톡! 놀이 중에도 카메라 설정을 바꿀 수 있어요.</footer>
 </main>
 
 <style>
@@ -83,21 +83,30 @@ h1{font:400 clamp(30px,4vw,54px)/1.2 var(--display);margin:0;letter-spacing:-.03
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,640px);background:var(--ink);color:#fff;border-radius:18px;padding:12px 18px;font-weight:700;font-size:15px;line-height:1.5}
 </style>
 <div id="hud" hidden>
-  <div class="hud-actions"><button type="button" id="btnBack">← 놀이 고르기</button><button type="button" id="btnPause" aria-label="잠깐 쉬기">Ⅱ 쉬기</button></div>
+  <div class="hud-actions"><button type="button" id="btnBack">← 놀이 고르기</button><button type="button" id="btnPause" aria-label="잠깐 쉬기">Ⅱ 쉬기</button><button type="button" id="btnCamera">카메라 설정</button></div>
   <div id="count" aria-live="off"></div>
 </div>
 <div id="loading" hidden>준비하고 있어요…</div>
 <div id="rest" hidden>
   <div>잠깐 쉬어요 🥤</div>
   <small>물 한 모금 마시고, 눈도 잠깐 쉬어요.</small>
-  <button type="button" id="btnResume">다시 놀기</button>
+  <button type="button" id="btnResume">다시 놀기</button><button type="button" id="btnRestCamera">카메라 설정</button>
 </div>
 <div id="calib" hidden>
   <i class="c c1">1</i><i class="c c2">2</i><i class="c c3">3</i><i class="c c4">4</i>
-  <div class="bar"><span>카메라 화면에서 바닥에 비친 네 모서리를 찾아, 같은 색·같은 번호 동그라미를 끌어다 놓으세요.</span><button type="button" id="btnCalibOk">맞추기 완료</button></div>
+  <div class="bar" role="group" aria-label="놀이 중 카메라 설정">
+    <div class="camera-heading"><strong>카메라 · 인식 영역 설정</strong><small>설정 중에는 놀이가 잠시 멈춰요.</small></div>
+    <div class="camera-controls"><label>놀이 방식 <select id="calibMode"><option value="floor">바닥 · 발로</option><option value="wall">벽 · 손으로</option></select></label><label>카메라 <select id="calibCamera"><option value="front">앞쪽 / 기본 카메라</option><option value="rear">뒤쪽 카메라</option></select></label><label><input type="checkbox" id="calibMirror">좌우 반전</label></div>
+    <p id="cameraStatus" role="status">손이나 발이 움직일 영역의 모서리에 같은 번호 점을 맞춰 주세요.</p>
+    <div class="camera-actions"><button type="button" id="btnCamRetry">다시 연결</button><button type="button" id="btnCalibReset">영역 초기화</button><button type="button" id="btnCalibCancel">취소</button><button type="button" id="btnCalibOk">맞추기 완료</button></div>
+  </div>
 </div>
 <div id="toast" role="alert" hidden></div>
 
+
+<style>
+#btnCamera{border:2px solid #fff;background:#ffffffed;border-radius:99px;padding:8px 13px;font:17px var(--display);color:#6d5e86}.hud-actions{flex-wrap:wrap;gap:6px}#hud{gap:6px}#count{white-space:nowrap}#calib .bar{width:min(94vw,900px);gap:9px;padding:12px 15px;max-height:48vh;overflow-y:auto;touch-action:pan-y;display:block;font-size:13px}.camera-heading{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.camera-heading strong{font-size:17px}.camera-heading small{font-size:12px;color:#89788c}.camera-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:10px}.camera-controls label{display:flex;align-items:center;gap:6px}.camera-controls select{max-width:250px;min-height:34px;border:1px solid #cabbdf;border-radius:8px;padding:5px;font:inherit;background:#fff}#cameraStatus{font-size:12px;line-height:1.5;margin:9px 0}.camera-actions{display:flex;gap:7px;flex-wrap:wrap}#calib .bar button{padding:6px 12px;font-size:15px;border-width:2px;background:#f5eef9}#calib .bar #btnCalibOk{background:#ffd978;margin-left:auto}#calib .bar button:disabled,#calib select:disabled{opacity:.5;cursor:wait}#rest #btnRestCamera{font-size:18px;padding:9px 20px;background:#fff}#loading{z-index:8}@media(max-width:520px){#btnBack{font-size:14px;padding:8px 10px}#btnPause,#btnCamera{font-size:14px;padding:8px 10px}#count{font-size:18px;padding:6px 10px}.camera-controls select{max-width:205px}#calib .bar{max-height:42vh}.camera-heading small{display:none}}
+</style>
 <script>
 (() => {
 'use strict';
@@ -114,12 +123,12 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 /* ---------- 설정 ---------- */
-const S = { src: 'floor', mirror: false, showCam: false, sound: true, rear: false, rest: 5, pace: .65, feet: true, calibrated: false, quad: [[.25, .3], [.75, .3], [.9, .85], [.1, .85]] };
+const S = { src: 'floor', mirror: false, showCam: false, sound: true, rear: false, rest: 5, pace: .65, feet: true, surface: 'floor', deviceId: '', calibrated: false, quad: [[.25, .3], [.75, .3], [.9, .85], [.1, .85]] };
 try { Object.assign(S, JSON.parse(localStorage.getItem('kongkong-floor-v2') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('kongkong-floor-v2', JSON.stringify(S)); } catch (e) {} };
 
-S.src=S.src==='touch'?'touch':'floor'; S.showCam=false; S.pace=clamp(Number(S.pace)||.65,.4,1);
-const isFloor = () => true; // 실제 바닥과 마우스 미리 보기 모두 같은 바닥 규칙
+S.src=['floor','wall','touch'].includes(S.src)?S.src:'floor'; S.surface=S.src==='wall'?'wall':S.surface==='wall'?'wall':'floor'; S.showCam=false; S.pace=clamp(Number(S.pace)||.65,.4,1);
+const isFloor = () => true; // 벽·바닥 모두 같은 보드 놀이 규칙; 입력은 S.surface로 구분
 
 /* 바닥 보정: 카메라 영상 속 네 모서리(quad) → 화면 단위 정사각형으로 가는 투영 변환 */
 function homography(q) {
@@ -166,7 +175,18 @@ const sfx = {
   tink: () => tone(pick([784, 880, 988, 1175, 1319]), .2, 'sine', .07),
   fanfare: () => [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, .28, 'triangle', .2, null, i * .13)),
 };
+function surfaceText(text){
+  if(S.surface!=='wall')return text;
+  const pairs=[['발자국','손자국'],['발피아노','손피아노'],['발끝','손끝'],['발로','손으로'],['발을','손을'],['발처럼','손처럼'],['발 위치','손 위치'],['걸음마다','손길마다'],['걸어보세요','손을 움직여 보세요'],['걸어가요','손을 뻗어요'],['걸어요','손을 움직여요'],['걷는 자리','손이 지나가는 자리'],['걸어도','손으로 쳐도']];
+  for(const [a,b] of pairs)text=text.split(a).join(b);return text;
+}
+function updateSurfaceLabels(){
+  document.querySelectorAll('.game b,.game .desc').forEach(el=>{if(!el.dataset.baseText)el.dataset.baseText=el.textContent;el.textContent=surfaceText(el.dataset.baseText);});
+  $('#count').setAttribute('aria-label',S.surface==='wall'?'손으로 놀이 진행':'발로 놀이 진행');
+}
+
 function say(text) {
+  text=surfaceText(text);
   if (!S.sound || !('speechSynthesis' in window)) return;
   try {
     speechSynthesis.cancel();
@@ -177,7 +197,7 @@ function say(text) {
 }
 
 /* ---------- 입력: 카메라(MediaPipe) + 터치 ---------- */
-let MP = null, vision = null, poseLM = null, handLM = null, stream = null, streamRear = null, camOn = false;
+let MP = null, vision = null, poseLM = null, handLM = null, stream = null, streamRear = null, streamDevice = '', camOn = false;
 const camPts = new Map(), touchPts = new Map();
 let lastVT = -1, lastSeen = 0;
 
@@ -187,20 +207,24 @@ async function makeLandmarker(Cls, opts, model) {
     catch (e) { if (delegate === 'CPU') throw e; }
   }
 }
-async function ensureCam(kind) {
-  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('camera');
-  if (stream && streamRear !== S.rear) { stream.getTracks().forEach(t => t.stop()); stream = null; }
-  if (!stream) {
-    stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: S.rear ? 'environment' : 'user', width: { ideal: 1280 }, height: { ideal: 720 } } });
-    streamRear = S.rear; video.srcObject = stream; await video.play();
+function stopCamera(){
+  camOn=false;if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;lastVT=-1;
+}
+async function ensureCam(kind,force=false) {
+  if(!navigator.mediaDevices?.getUserMedia)throw new Error('camera');
+  const device=S.deviceId||'';
+  if(stream&&(force||streamRear!==S.rear||streamDevice!==device||stream.getVideoTracks().every(t=>t.readyState==='ended')))stopCamera();
+  if(!stream){
+    camOn=false;
+    const constraint=device?{deviceId:{exact:device}}:{facingMode:{ideal:S.rear?'environment':'user'}};
+    const acquired=await navigator.mediaDevices.getUserMedia({audio:false,video:{...constraint,width:{ideal:1280},height:{ideal:720}}});
+    stream=acquired;streamRear=S.rear;streamDevice=device;video.srcObject=acquired;
+    try{await video.play();}catch(e){stopCamera();throw e;}
+    lastVT=-1;
   }
-  if (!vision) {
-    MP = await import(`${MP_URL}/vision_bundle.mjs`);
-    vision = await MP.FilesetResolver.forVisionTasks(`${MP_URL}/wasm`);
-  }
-  if (kind !== 'hand' && !poseLM) poseLM = await makeLandmarker(MP.PoseLandmarker, { numPoses: 4 }, POSE_MODEL);
-  if (kind === 'hand' && !handLM) handLM = await makeLandmarker(MP.HandLandmarker, { numHands: 4 }, HAND_MODEL);
-  camOn = true;
+  if(!vision){MP=await import(`${MP_URL}/vision_bundle.mjs`);vision=await MP.FilesetResolver.forVisionTasks(`${MP_URL}/wasm`);}
+  if(!poseLM)poseLM=await makeLandmarker(MP.PoseLandmarker,{numPoses:4},POSE_MODEL);
+  camOn=true;
 }
 function fit() {
   const vw = video.videoWidth || 16, vh = video.videoHeight || 9, s = Math.max(W / vw, H / vh);
@@ -209,37 +233,19 @@ function fit() {
 function detect(now) {
   if (video.readyState < 2 || video.currentTime === lastVT) return;
   lastVT = video.currentTime;
-  const f = fit(), raw = [];
-  const X = l => f.ox + (S.mirror ? 1 - l.x : l.x) * f.dw, Y = l => f.oy + l.y * f.dh;
-  try {
-    if (isFloor() && poseLM && HM) {
-      // 발(뒤꿈치와 발끝의 가운데)은 바닥 평면 위에 있으므로 투영 변환으로 바닥 좌표를 구할 수 있다
-      const res = poseLM.detectForVideo(video, now);
-      (res.landmarks || []).forEach((lm, pi) => [[29, 31], [30, 32]].forEach(([a, b], k) => {
-        const A = lm[a], B = lm[b];
-        if (Math.min(A.visibility ?? 1, B.visibility ?? 1) < .4) return;
-        const [u, v] = toFloor((A.x + B.x) / 2, (A.y + B.y) / 2);
-        if (u > -.08 && u < 1.08 && v > -.08 && v < 1.08) raw.push({ id: `f${pi}-${k}`, x: u * W, y: v * H, r: Math.min(W, H) * .045, kind: 'foot' });
+  const raw=[];
+  try{
+    if(poseLM&&HM){
+      const result=poseLM.detectForVideo(video,now),wall=S.surface==='wall';
+      const pairs=wall?[[15,19],[16,20]]:[[29,31],[30,32]];
+      (result.landmarks||[]).forEach((lm,person)=>pairs.forEach(([ai,bi],side)=>{
+        const A=lm[ai],B=lm[bi];if(!A||!B||Math.min(A.visibility??1,B.visibility??1)<.4)return;
+        const x=(A.x+B.x)/2,y=(A.y+B.y)/2,[u,v]=toFloor(S.mirror?1-x:x,y);
+        if(Number.isFinite(u)&&Number.isFinite(v)&&u>-.08&&u<1.08&&v>-.08&&v<1.08)
+          raw.push({id:`${wall?'h':'f'}${person}-${side}`,x:u*W,y:v*H,r:Math.min(W,H)*(wall?.055:.045),kind:wall?'hand':'foot'});
       }));
-    } else if (S.src === 'pose' && poseLM) {
-      const res = poseLM.detectForVideo(video, now);
-      (res.landmarks || []).forEach((lm, pi) => {
-        const sw = Math.hypot((lm[11].x - lm[12].x) * f.dw, (lm[11].y - lm[12].y) * f.dh);
-        const r = clamp(sw * .42, 38, 130);
-        // 손(검지 쪽), 코, 발끝: 온몸으로 닿을 수 있게
-        [[19, 'hand', 1], [20, 'hand', 1], [0, 'head', .9], [31, 'foot', .8], [32, 'foot', .8]].forEach(([i, kind, k]) => {
-          const l = lm[i];
-          if ((l.visibility ?? 1) > .5) raw.push({ id: `p${pi}-${i}`, x: X(l), y: Y(l), r: r * k, kind });
-        });
-      });
-    } else if (S.src === 'hand' && handLM) {
-      const res = handLM.detectForVideo(video, now);
-      (res.landmarks || []).forEach((lm, hi) => {
-        const size = Math.hypot((lm[0].x - lm[9].x) * f.dw, (lm[0].y - lm[9].y) * f.dh);
-        raw.push({ id: `h${hi}`, x: X(lm[9]), y: Y(lm[9]), r: clamp(size * .9, 40, 140), kind: 'hand' });
-      });
     }
-  } catch (e) { return; }
+  }catch(e){return;}
   raw.forEach(p => {
     const o = camPts.get(p.id);
     if (o) { o.x += (p.x - o.x) * .55; o.y += (p.y - o.y) * .55; o.r += (p.r - o.r) * .3; o.seen = now; }
@@ -250,26 +256,28 @@ function detect(now) {
 let calib = false, dragI = -1, pending = null;
 const QC = ['#ff5a4d', '#f5b400', '#38c172', '#3b82f6'];
 function calibDrag(e) {
+  if(cameraBusy)return;
   const f = fit();
   if (e.type === 'pointerdown') {
     dragI = -1; let best = 70;
     S.quad.forEach(([u, v], i) => { const d = Math.hypot(f.ox + u * f.dw - e.clientX, f.oy + v * f.dh - e.clientY); if (d < best) { best = d; dragI = i; } });
     if (dragI >= 0) try { cv.setPointerCapture(e.pointerId); } catch (x) {}
   }
-  if (dragI >= 0 && e.type !== 'pointerup') S.quad[dragI] = [(e.clientX - f.ox) / f.dw, (e.clientY - f.oy) / f.dh];
+  if (dragI >= 0 && e.type !== 'pointerup') S.quad[dragI] = [clamp((e.clientX-f.ox)/f.dw,0,1),clamp((e.clientY-f.oy)/f.dh,0,1)];
   if (e.type === 'pointerup' || e.type === 'pointercancel') dragI = -1;
 }
 function drawCalib() {
   ctx.fillStyle = '#10202f'; ctx.fillRect(0, 0, W, H);
   const f = fit();
-  if (video.readyState >= 2) { ctx.globalAlpha = .85; ctx.drawImage(video, f.ox, f.oy, f.dw, f.dh); ctx.globalAlpha = 1; }
+  if(video.srcObject&&video.readyState>=2){ctx.save();ctx.globalAlpha=.85;if(S.mirror){ctx.translate(W,0);ctx.scale(-1,1);}ctx.drawImage(video,f.ox,f.oy,f.dw,f.dh);ctx.restore();}
   const P = S.quad.map(([u, v]) => [f.ox + u * f.dw, f.oy + v * f.dh]);
   ctx.strokeStyle = '#fff'; ctx.lineWidth = 4; ctx.beginPath(); P.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); ctx.stroke();
   P.forEach(([x, y], i) => { ctx.fillStyle = QC[i]; ctx.strokeStyle = '#fff'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(x, y, 28, 0, 6.29); ctx.fill(); ctx.stroke(); label(String(i + 1), x, y, 26); });
 }
 ['pointerdown', 'pointermove', 'pointerup', 'pointercancel'].forEach(t => cv.addEventListener(t, e => { if (calib) calibDrag(e); }));
-cv.addEventListener('pointerdown', e => !calib && touchPts.set('t' + e.pointerId, { id: 't' + e.pointerId, x: e.clientX, y: e.clientY, r: 46, kind: 'hand', mouse: e.pointerType === 'mouse' }));
+cv.addEventListener('pointerdown', e => !calib && !cameraEditing && touchPts.set('t' + e.pointerId, { id: 't' + e.pointerId, x: e.clientX, y: e.clientY, r: 46, kind: 'hand', mouse: e.pointerType === 'mouse' }));
 cv.addEventListener('pointermove', e => {
+  if(calib||cameraEditing)return;
   const id = 't' + e.pointerId, p = touchPts.get(id);
   if (p) { p.x = e.clientX; p.y = e.clientY; }
   else if (e.pointerType === 'mouse') touchPts.set(id, { id, x: e.clientX, y: e.clientY, r: 46, kind: 'hand', mouse: true });
@@ -298,6 +306,7 @@ function emoji(ch, x, y, size, rot = 0) {
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#000'; ctx.fillText(ch, 0, size * .06); ctx.restore();
 }
 function label(text, x, y, size, fill = '#fff') {
+  text=surfaceText(text);
   ctx.font = `${size}px Jua, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif`;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   ctx.lineWidth = size * .22; ctx.strokeStyle = '#1d3557'; ctx.strokeText(text, x, y);
@@ -1134,9 +1143,10 @@ function drawPts(pts) {
   }
 }
 function frame(now) {
-  const dt = Math.max(0,Math.min(.05, (now - last) / 1000)); last = now; clock += dt;
+  const dt = Math.max(0,Math.min(.05, (now - last) / 1000)); last = now; if(!cameraEditing&&!calib)clock += dt;
   if (calib) { drawCalib(); requestAnimationFrame(frame); return; }
-  if (camOn && game && S.src==='floor') detect(now);
+  if(cameraEditing){drawBg();if(game?.bg)game.bg();if(game)game.draw();requestAnimationFrame(frame);return;}
+  if (camOn && game && S.src!=='touch') detect(now);
   for (const [id, p] of camPts) if (now - p.seen > 280) camPts.delete(id);
   const pts = game && !resting ? [...camPts.values(), ...touchPts.values()] : [];
   drawBg();
@@ -1156,47 +1166,142 @@ function frame(now) {
     if (banner.t > 2.8) banner = null;
   }
   if (game && camOn && S.src !== 'touch' && now - lastSeen > 3500 && !resting)
-    label(isFloor() ? '카메라에 발까지 보이게 들어와요' : S.src === 'pose' ? '카메라에 몸이 다 보이게 서 주세요' : '카메라에 손을 보여 주세요', W / 2, H - 46, clamp(W * .03, 20, 34));
+    label(S.surface==='wall'?'카메라에 손이 보이게 움직여 주세요':'카메라에 발까지 보이게 들어와요', W / 2, H - 46, clamp(W * .03, 20, 34));
   requestAnimationFrame(frame);
 }
 
 /* ---------- 화면 전환 ---------- */
 function toast(msg, ms = 9000) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, ms); }
-function setSrc(src) {
-  S.src = src==='floor'?'floor':'touch'; camPts.clear(); touchPts.clear(); save();
-  document.querySelectorAll('.src button').forEach(b => b.setAttribute('aria-pressed', b.dataset.src === src));
-  statusEl.textContent = src === 'floor' ? '빔프로젝터를 바닥에 비추고, 카메라는 옆에서 바닥 전체와 아이들 발이 보이게 세워 주세요. 처음에 바닥 영역을 맞춥니다.' : src === 'touch' ? '카메라 없이 미리 보기 · 화면을 누르거나 마우스를 움직이면 발처럼 반응해요.' : '놀이를 고르면 카메라가 켜져요. 처음 한 번은 인식 모델을 내려받아요.';
+function setSrc(src){
+  S.src=['floor','wall'].includes(src)?src:'touch';
+  if(S.src!=='touch'&&S.surface!==S.src){S.surface=S.src;S.calibrated=false;S.quad=defaultQuad();HM=homography(S.quad);}
+  camPts.clear();touchPts.clear();save();updateSurfaceLabels();
+  document.querySelectorAll('.src button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.src===S.src));
+  statusEl.textContent=S.src==='wall'?'벽에 투사하고 손으로 톡! 카메라에 아이의 몸과 손이 보이게 놓아 주세요. 놀이 중에도 카메라 설정을 바꿀 수 있어요.':S.src==='floor'?'바닥에 투사하고 발로 톡! 카메라에 아이의 몸과 발이 보이게 놓아 주세요. 놀이 중에도 카메라 설정을 바꿀 수 있어요.':`카메라 없이 ${S.surface==='wall'?'벽 · 손':'바닥 · 발'} 놀이 미리 보기 · 화면을 누르거나 마우스를 움직여 보세요.`;
 }
+let startingGame=false;
 async function startGame(key) {
-  if(!GAMES[key])return;
+  if(!GAMES[key]||startingGame||cameraEditing)return;
+  startingGame=true;try{
   audioOn(); resting=false; $('#rest').hidden=true; banner=null; parts.length=0;
   if (S.src !== 'touch') {
     $('#loading').hidden = false;
     try { await ensureCam(S.src); }
     catch (e) {
       camOn = false; setSrc('touch');
-      toast('카메라 연결을 확인해 주세요. 지금은 마우스 미리 보기로 전환했어요. 실제 바닥 놀이는 카메라 접근이 가능한 HTTPS 주소나 로컬 서버에서 실행해 주세요.');
+      toast('카메라 연결을 확인해 주세요. 지금은 마우스 미리 보기로 전환했어요. 실제 벽·바닥 놀이는 카메라 접근이 가능한 HTTPS 주소나 로컬 서버에서 실행해 주세요.');
     }
     $('#loading').hidden = true;
   }
-  if (S.src==='floor' && camOn && !S.calibrated) { openCalib(key); return; }
+  if (S.src!=='touch' && camOn && !S.calibrated) { openCalib(key);await listCameras();return; }
   camPts.clear(); touchPts.clear(); lastSeen = performance.now(); shown = null;
   game = GAMES[key]; game.start();
   home.hidden = true; hud.hidden = false;
+  }finally{startingGame=false;}
 }
-function openCalib(key) { pending = key || null; calib = true; home.hidden = true; hud.hidden = true; $('#calib').hidden = false; }
-$('#btnCalibOk').addEventListener('click', () => {
-  const h = homography(S.quad);
-  if (!h) { toast('네 모서리가 겹치지 않게 놓아 주세요.', 4000); return; }
-  HM = h; S.calibrated = true; save(); calib = false; $('#calib').hidden = true;
-  if (pending) { const k = pending; pending = null; startGame(k); } else home.hidden = false;
+/* 카메라 조정 중에는 놀이 객체와 점수, 게임 시간을 그대로 보관한다. */
+let cameraEditing=false,cameraBusy=false,cameraSession=null;
+const defaultQuad=()=>[[.25,.3],[.75,.3],[.9,.85],[.1,.85]];
+function cameraState(){return {src:S.src,surface:S.surface,rear:S.rear,deviceId:S.deviceId||'',mirror:S.mirror,calibrated:S.calibrated,quad:S.quad.map(p=>p.slice()),resting,hadCamera:camOn};}
+function clearInput(){camPts.clear();touchPts.clear();lastVT=-1;lastSeen=performance.now();}
+function cameraMessage(text){$('#cameraStatus').textContent=text;}
+function setCameraBusy(value){
+  cameraBusy=value;
+  ['#calibCamera','#calibMode','#calibMirror','#btnCamRetry','#btnCalibReset','#btnCalibCancel'].forEach(id=>$(id).disabled=value);
+  $('#btnCalibOk').disabled=value||!camOn;
+}
+async function listCameras(){
+  const select=$('#calibCamera'),selected=S.deviceId?'device:'+S.deviceId:S.rear?'rear':'front';
+  select.replaceChildren();
+  const add=(value,text)=>{const op=document.createElement('option');op.value=value;op.textContent=text;select.appendChild(op);};
+  add('front','앞쪽 / 기본 카메라');add('rear','뒤쪽 카메라');
+  try {const devices=await navigator.mediaDevices.enumerateDevices();let n=0;for(const d of devices)if(d.kind==='videoinput'&&d.deviceId)add('device:'+d.deviceId,d.label||`카메라 ${++n}`);}catch(e){}
+  if(S.deviceId&&![...select.options].some(o=>o.value===selected))add(selected,'선택했던 카메라');
+  select.value=selected;
+}
+function openCalib(key){
+  if(!cameraSession)cameraSession=cameraState();
+  pending=key||null;cameraEditing=true;calib=true;dragI=-1;clearInput();
+  home.hidden=true;hud.hidden=true;$('#rest').hidden=true;$('#calib').hidden=false;
+  $('#calibMode').value=S.surface;$('#calibMirror').checked=!!S.mirror;
+  $('#btnCalibOk').textContent=game?'맞추고 놀이 계속':'맞추기 완료';
+  cameraMessage(S.surface==='wall'?'손이 닿을 영역에 네 점을 맞춰 주세요. 좌우가 반대면 좌우 반전을 켜세요.':'카메라 영상에 보이는 바닥 놀이판의 네 모서리에 점을 맞춰 주세요.');
+  setCameraBusy(false);
+}
+async function connectCameraEditor(force=false){
+  if(cameraBusy)return;
+  setCameraBusy(true);cameraMessage('카메라를 연결하고 있어요…');
+  try{
+    await ensureCam('pose',force);await listCameras();
+    cameraMessage(S.surface==='wall'?'손을 움직일 영역을 네 점으로 맞춰 주세요. 좌우가 반대면 좌우 반전을 켜세요.':'네 점을 놀이판 모서리에 맞춘 뒤 완료를 눌러 주세요.');
+  }catch(e){camOn=false;cameraMessage('카메라에 연결하지 못했어요. 카메라 선택·권한을 확인하고 다시 연결하거나 취소해 주세요.');}
+  finally{setCameraBusy(false);}
+}
+async function editCamera(){
+  if(cameraEditing||cameraBusy)return;
+  audioOn();openCalib(null);await connectCameraEditor(false);
+}
+function closeCameraEditor(){
+  calib=false;cameraEditing=false;cameraBusy=false;dragI=-1;$('#calib').hidden=true;clearInput();
+  $('#optRear').checked=!!S.rear;last=performance.now();
+}
+function validQuad(q){
+  let sign=0,area=0;
+  for(let i=0;i<4;i++){
+    const a=q[i],b=q[(i+1)%4],c=q[(i+2)%4];
+    if(a.some(v=>!Number.isFinite(v)||v<0||v>1))return false;
+    const cross=(b[0]-a[0])*(c[1]-b[1])-(b[1]-a[1])*(c[0]-b[0]);
+    if(Math.abs(cross)<.0001||(sign&&Math.sign(cross)!==sign))return false;
+    sign=Math.sign(cross);area+=a[0]*b[1]-b[0]*a[1];
+  }
+  return Math.abs(area)>.015;
+}
+function acceptCamera(){
+  if(cameraBusy||!camOn)return;
+  const h=validQuad(S.quad)&&homography(S.quad);
+  if(!h){cameraMessage('네 점이 겹치거나 선이 교차하지 않게 모서리 순서대로 맞춰 주세요.');return;}
+  const next=pending,previous=cameraSession;pending=null;cameraSession=null;
+  HM=h;S.calibrated=true;S.src=S.surface;save();closeCameraEditor();setSrc(S.surface);
+  if(next){startGame(next);return;}
+  if(game){resting=!!previous?.resting;hud.hidden=false;home.hidden=true;$('#rest').hidden=!resting;}
+  else {home.hidden=false;hud.hidden=true;}
+}
+async function cancelCamera(){
+  if(cameraBusy||!cameraSession)return;
+  const previous=cameraSession;
+  const changed=(streamRear!==previous.rear||streamDevice!==previous.deviceId||!stream||!camOn);
+  const {resting:wasResting,hadCamera,...settings}=previous;Object.assign(S,settings);HM=homography(S.quad);
+  if(hadCamera&&changed){
+    setCameraBusy(true);cameraMessage('이전 카메라로 돌아가고 있어요…');
+    try{await ensureCam('pose',true);}catch(e){S.src='touch';S.calibrated=false;stopCamera();toast('이전 카메라를 연결하지 못해 미리 보기로 돌아왔어요. 놀이 진행은 유지됩니다.');}
+    finally{setCameraBusy(false);}
+  }else if(!hadCamera){stopCamera();}
+  pending=null;cameraSession=null;closeCameraEditor();setSrc(S.src);
+  resting=wasResting;home.hidden=!!game;hud.hidden=!game;$('#rest').hidden=!(game&&resting);
+}
+$('#calibCamera').addEventListener('change',async()=>{
+  if(cameraBusy)return;
+  const value=$('#calibCamera').value;
+  S.deviceId=value.startsWith('device:')?value.slice(7):'';
+  if(!S.deviceId)S.rear=value==='rear';
+  S.calibrated=false;S.quad=defaultQuad();await connectCameraEditor(true);
 });
-$('#btnCalib').addEventListener('click', async () => {
-  audioOn(); setSrc('floor'); $('#loading').hidden = false;
-  try { await ensureCam('floor'); openCalib(null); }
-  catch (e) { toast('이 화면에서는 카메라를 쓸 수 없어요. 파일을 https 주소(Vercel 등)에 올려 아이패드에서 열어 주세요.'); }
-  $('#loading').hidden = true;
+$('#calibMode').addEventListener('change',()=>{
+  S.surface=$('#calibMode').value;S.calibrated=false;S.quad=defaultQuad();clearInput();
+  cameraMessage(S.surface==='wall'?'벽 놀이: 손이 움직일 영역에 점을 맞춰 주세요.':'바닥 놀이: 발이 움직일 영역에 점을 맞춰 주세요.');
 });
+$('#calibMirror').addEventListener('change',()=>{
+  S.mirror=$('#calibMirror').checked;S.calibrated=false;
+  S.quad=S.quad.map(([u,v])=>[1-u,v]);[S.quad[0],S.quad[1]]=[S.quad[1],S.quad[0]];[S.quad[2],S.quad[3]]=[S.quad[3],S.quad[2]];clearInput();
+});
+$('#btnCalibReset').addEventListener('click',()=>{S.quad=defaultQuad();S.calibrated=false;dragI=-1;});
+$('#btnCamRetry').addEventListener('click',()=>connectCameraEditor(true));
+$('#btnCalibOk').addEventListener('click',acceptCamera);
+$('#btnCalibCancel').addEventListener('click',cancelCamera);
+$('#btnCamera').addEventListener('click',editCamera);
+$('#btnRestCamera').addEventListener('click',editCamera);
+$('#btnCalib').addEventListener('click',editCamera);
+
 function goHome() {
   game = null; banner = null; parts.length = 0; touchPts.clear(); camPts.clear(); resting=false; $('#rest').hidden=true;
   try { speechSynthesis.cancel(); } catch (e) {}
@@ -1214,7 +1319,7 @@ const bind = (id, key, num) => {
   el.addEventListener('change', () => { S[key] = el.type === 'checkbox' ? el.checked : (num ? +el.value : el.value); save(); });
 };
 bind('#optSound','sound');bind('#optRear','rear');bind('#optRest','rest',true);bind('#optPace','pace',true);bind('#optFeet','feet');
-$('#optRear').addEventListener('change',()=>{S.calibrated=false;save();});
+$('#optRear').addEventListener('change',()=>{S.deviceId='';S.calibrated=false;save();});
 
 document.querySelectorAll('canvas[data-friend]').forEach(c=>drawFriend(c.getContext('2d'),c.dataset.friend,160,157,175,{t:.4,idle:true,variant:Number(c.dataset.variant)||0}));
 const welcome=$('#welcomeArt').getContext('2d');
